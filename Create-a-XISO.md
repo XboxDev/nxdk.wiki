@@ -1,6 +1,6 @@
 This is part of the [[Getting Started]] guide. Please read the full guide if you have trouble.
 
-# Create a XISO
+---
 
 To generate an ISO file that can be burned to a disc, or passed to the XQEMU
 emulator via the `-drive index=1,media=cdrom,file=/path/to/your.iso` parameter,
