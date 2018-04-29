@@ -1,6 +1,6 @@
 This is part of the [[Getting Started]] guide. Please read the full guide if you have trouble.
 
-# Build a Sample
+---
 
 To build the 0ldskoo1 sample, you can run:
 
