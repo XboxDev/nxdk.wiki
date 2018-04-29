@@ -51,15 +51,6 @@ For example, if lld-link-6.0 is in /usr/bin:
 
 `ln -s /usr/bin/lld-link-6.0 /usr/bin/lld-link`
 
-Finally we are ready to download the nxdk! Run these commands:
-
-```
-git clone https://github.com/xqemu/nxdk.git
-cd nxdk
-git submodule init && git submodule update --recursive
-```
-
-
 ### Option 2: MSYS2
 
 Install [MSYS2](http://www.msys2.org/)
