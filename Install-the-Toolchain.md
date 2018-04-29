@@ -1,6 +1,6 @@
 This is part of the [[Getting Started]] guide. Please read the full guide if you have trouble.
 
-# Install the Toolchain
+---
 
 Run the following commands in your shell:
 
