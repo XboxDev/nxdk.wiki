@@ -1,6 +1,6 @@
 This is part of the [[Getting Started]] guide. Please read the full guide if you have trouble.
 
-# Prerequisites
+---
 
 You will need the following tools:
 - GNU make
