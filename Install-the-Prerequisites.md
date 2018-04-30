@@ -33,23 +33,23 @@ then save the file and quit (ctrl+x and then press the 'y' key to save). Now it 
 
 `sudo apt-get update && sudo apt-get upgrade`
 
-we can now install llvm:
+we can now install llvm (and it's other dependencies):
 
-`sudo apt-get install clang-4.0 lldb-4.0 llvm-4.0 llvm-4.0-dev`
+`sudo apt-get install clang-4.0 lldb-4.0 llvm-4.0 llvm-4.0-dev lld-4.0`
 
 you might need to create an alias for lld-link:
 
-`alias lld-link=lld-link-6.0`
+`alias lld-link=lld-link-4.0`
 
 If the alias does not work, you may need to create a symlink:
 
-`which lld-link-6.0`
+`which lld-link-4.0`
 
-`ln -s <path to lld-link-6.0 from previous cmd> <path>/lld-link`
+`ln -s <path to lld-link-4.0 from previous cmd> <path>/lld-link`
 
-For example, if lld-link-6.0 is in /usr/bin:
+For example, if lld-link-4.0 is in /usr/bin:
 
-`ln -s /usr/bin/lld-link-6.0 /usr/bin/lld-link`
+`ln -s /usr/bin/lld-link-4.0 /usr/bin/lld-link`
 
 ### Option 2: MSYS2
 
