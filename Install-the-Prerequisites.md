@@ -11,6 +11,7 @@ You will need the following tools:
 
 You will find platform specific instructions to install these below.
 
+
 ## Windows
 
 ### Option 1: Windows subsystem for Linux (Windows 10 only)
@@ -37,20 +38,6 @@ we can now install llvm (and it's other dependencies):
 
 `sudo apt-get install clang-4.0 lldb-4.0 llvm-4.0 llvm-4.0-dev lld-4.0`
 
-you might need to create an alias for lld-link:
-
-`alias lld-link=lld-link-4.0`
-
-If the alias does not work, you may need to create a symlink:
-
-`which lld-link-4.0`
-
-`ln -s <path to lld-link-4.0 from previous cmd> <path>/lld-link`
-
-For example, if lld-link-4.0 is in /usr/bin:
-
-`ln -s /usr/bin/lld-link-4.0 /usr/bin/lld-link`
-
 ### Option 2: MSYS2
 
 Install [MSYS2](http://www.msys2.org/)
@@ -59,10 +46,13 @@ In MSYS2 Shell:
 
 `pacman -S make git gcc bison flex llvm clang`
 
+
 ## macOS
+
 On macOS with [Homebrew](http://brew.sh/), this should do the job (XCode ships with make and bison and flex):
 
 `brew install llvm --with-lld --with-clang`
+
 
 ## Linux
 
