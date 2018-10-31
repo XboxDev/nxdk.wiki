@@ -1,4 +1,4 @@
-This guide will help you to install the opensource nxdk, so you can write homebrews and test programs for your real XBOX or emulator (CxBx-Reloaded, XQEMU etc).
+This guide will help you to install the open-source nxdk toolchain, so you can write software for your real original Xbox or emulator (Cxbx-Reloaded, XQEMU and others).
 
 1. [[Install the Prerequisites]]
 2. [[Install the Toolchain]]
