@@ -36,28 +36,38 @@ then save the file and quit (ctrl+x and then press the 'y' key to save). Now it 
 
 we can now install llvm (and it's other dependencies):
 
-`sudo apt-get install clang-4.0 lldb-4.0 llvm-4.0 llvm-4.0-dev lld-4.0`
+```
+sudo apt-get install clang-4.0 lldb-4.0 llvm-4.0 llvm-4.0-dev lld-4.0
+```
 
 ### Option 2: MSYS2
 
 Install [MSYS2](http://www.msys2.org/)
 
-In MSYS2 Shell:
+In a MSYS2 MinGW64 Shell, run:
 
-`pacman -S make git gcc bison flex llvm clang`
+```
+pacman -S make git bison flex mingw-w64-x86_64-gcc mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
+```
+
+> Using a regular MSYS2 shell will fail later on as the required building system is not supported there.
 
 
 ## macOS
 
 On macOS with [Homebrew](http://brew.sh/), this should do the job (XCode ships with make and bison and flex):
 
-`brew install llvm --with-lld --with-clang`
+```
+brew install llvm --with-lld --with-clang
+```
 
 
 ## Linux
 
 ### Ubuntu
 
-`sudo apt-get install build-essential flex bison clang git`
+```
+sudo apt-get install build-essential flex bison clang git
+```
 
 Then install lld from an [LLVM nightly package](http://apt.llvm.org/)
