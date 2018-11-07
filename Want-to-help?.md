@@ -5,3 +5,4 @@ nxdk stills needs a lot of love and if you want to contribute there are some poi
 * [Audio has been documented last year](http://xboxdevwiki.net/APU) (also [ADPCM](http://xboxdevwiki.net/Xbox_ADPCM) and [DSP](http://xboxdevwiki.net/DSP)), but no driver exists yet. Someone should work on an OpenAL driver and integrate the modernized a56 fork (DSP assembler).
 * Network via lwip is working, but it doesn't load any network-config (but already supports DHCP) and performance is rather poor.
 * There's also a rudimentary USB driver. It has an abstract gamepad driver / API. Having a libusb frontend would be very beneficial and allow for a large number of applications + we could address bugs in the gamepad driver more easily.
+* More documentation and information about nxdk
