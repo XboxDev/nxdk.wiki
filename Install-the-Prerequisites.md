@@ -67,7 +67,7 @@ brew install llvm --with-lld --with-clang
 ### Ubuntu
 
 ```
-sudo apt-get install build-essential flex bison clang git
+sudo apt-get install build-essential flex bison clang lld git
 ```
 
-Then install lld from an [LLVM nightly package](http://apt.llvm.org/)
+On older versions of Ubuntu, you may need to install lld via a [LLVM nightly package](http://apt.llvm.org/) instead.
