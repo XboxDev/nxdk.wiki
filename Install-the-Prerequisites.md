@@ -18,26 +18,10 @@ You will find platform specific instructions to install these below.
 
 You will need the Windows Subsystem for Linux. If you haven't installed it yet, please follow this guide prior to start: https://docs.microsoft.com/it-it/windows/wsl/install-win10
 
-Open a Bash shell and run the following command
-
-`sudo apt-get install build-essential flex bison clang git`
-
-Now, you will have to add the llvm repository to your sources.list. So, run this command:
-
-`sudo nano /etc/apt/sources.list`
-
-and paste this string at the end of the list:
-
-`deb http://apt.llvm.org/xenial/ llvm-toolchain-xenial main`
-
-then save the file and quit (ctrl+x and then press the 'y' key to save). Now it is time to refresh, with:
-
-`sudo apt-get update && sudo apt-get upgrade`
-
-we can now install llvm (and it's other dependencies):
+The following assumes you've installed the base Ubuntu install image from the Microsoft Store. It's current version as of writing this is 18.04 which has the same install steps as a real Ubuntu image.
 
 ```
-sudo apt-get install clang-4.0 lldb-4.0 llvm-4.0 llvm-4.0-dev lld-4.0
+apt-get install build-essential flex bison clang lld git
 ```
 
 ### Option 2: MSYS2
@@ -47,7 +31,8 @@ Install [MSYS2](http://www.msys2.org/)
 In a MSYS2 MinGW64 Shell, run:
 
 ```
-pacman -S make git bison flex mingw-w64-x86_64-gcc mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
+pacman -S make git bison flex mingw-w64-x86_64-gcc \
+mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 ```
 
 > Using a regular MSYS2 shell will fail later on as the required building system is not supported there.
