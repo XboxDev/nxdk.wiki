@@ -42,7 +42,7 @@ Here you can see that the ".text" section is loaded at virtual address 0x60000, 
 
 ### Start XQEMU
 
-Run XQEMU as normal, but append to the command line the `-s` flag to enable the GDB server, and the `-S` flag to get XQEMU to wait for you to connect before running code. A GDB server is now running at `127.0.0.1:1234`, halted at the reset vector (CPU startup) waiting for you to connect.
+Run XQEMU as normal, but append to the command line the `-s` flag to enable the GDB server, and the `-S` flag to get XQEMU to wait for you to connect before allowing the virtual CPU to execute any code. A GDB server is now running at `127.0.0.1:1234`, halted at the reset vector (CPU startup), waiting for you to connect.
 
 ### Start GDB
 
@@ -65,16 +65,16 @@ Start `gdb` and run the following commands, or put them in a `.gdbinit` file to 
     # Connect to the XQEMU GDB server
     target remote 127.0.0.1:1234
 
-    # Stop at the start of the `main` function
+    # Stop execution at the beginning of the `main` function
     b main
 
-    # Let XQEMU run code until we hit our breakpoint
+    # Let XQEMU run until the CPU tries to execute from the address
+    # we have placed our breakpoint(s)
     c
 
-Now XQEMU will run until the first instruction of the `main` function, then break into an interactive shell. From here, you can:
-* print variables (`p var`),
-* navigate the stack frame (`up`, `down`),
-* set additional breakpoints (`b`, e.g. at line 120 `b main.c:120`),
-* step to the next line (`n`), or
-* allow it to continue normally (`c`) until the next breakpoint is encountered.
-
+Now XQEMU will run until the CPU begins executing the `main` function. Once the breakpoint is hit, or if you press `Ctrl-C` at any time, GDB will present an interactive shell. From here, you can:
+* Print (or modify) variables (`p var`),
+* Navigate stack frames (`up`, `down`),
+* Set additional breakpoints (`b`, e.g. at line 120 `b main.c:120`),
+* Step to the next line of source code (`n`), or
+* Allow the CPU to run normally (`c`) until the next breakpoint is encountered.
