@@ -13,7 +13,7 @@ We need to explicitly specify that we want debug information to be included in t
     make clean
     make DEBUG=y -j12
 
-### Getting .text Section Address
+### Getting Section Addresses
 
 Now we need to get the virtual address of the sections which we are interested in. There are several ways to do this, such as using the [xbedump](https://github.com/XboxDev/xbedump) tool.
 
