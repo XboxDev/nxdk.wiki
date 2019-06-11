@@ -2,10 +2,10 @@ This is part of the [[Getting Started]] guide. Please read the full guide if you
 
 ---
 
-To build the 0ldskoo1 sample, you can run:
+To build the mesh sample, you can run:
 
 ```
-cd samples/0ldskoo1
+cd samples/mesh
 make
 ```
 
