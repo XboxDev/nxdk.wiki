@@ -10,7 +10,7 @@ cd nxdk
 git submodule init && git submodule update --recursive
 ```
 
-or if your version of git is recent and supports recursive cloning, you can use this single command instead:
+Or if your version of git is recent and supports recursive cloning, you can use this single command instead:
 
 ```
 git clone --recursive https://github.com/xqemu/nxdk.git
