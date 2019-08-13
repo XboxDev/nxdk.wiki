@@ -43,7 +43,7 @@ mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 On macOS with [Homebrew](http://brew.sh/), this should do the job (XCode ships with make and bison and flex):
 
 ```
-brew install llvm --with-lld --with-clang
+brew install llvm
 ```
 
 
