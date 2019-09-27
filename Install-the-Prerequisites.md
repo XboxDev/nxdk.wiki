@@ -56,3 +56,9 @@ sudo apt-get install build-essential flex bison clang lld git
 ```
 
 On older versions of Ubuntu, you may need to install lld via a [LLVM nightly package](http://apt.llvm.org/) instead.
+
+### Debian
+
+```
+sudo apt install build-essential flex bison clang llvm lld git
+```
