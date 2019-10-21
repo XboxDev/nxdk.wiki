@@ -4,6 +4,7 @@ This is part of the [[Getting Started]] guide. Please read the full guide if you
 
 You will need the following tools:
 - GNU make
+- [CMake](https://cmake.org/)
 - [clang](http://clang.llvm.org/)
 - [GNU bison](https://www.gnu.org/software/bison/) and [flex](http://flex.sourceforge.net/)
 - [lld](http://lld.llvm.org/)
@@ -21,7 +22,7 @@ You will need the Windows Subsystem for Linux. If you haven't installed it yet, 
 The following assumes you've installed the base Ubuntu install image from the Microsoft Store. It's current version as of writing this is 18.04 which has the same install steps as a real Ubuntu image.
 
 ```
-apt-get install build-essential flex bison clang lld git
+apt-get install build-essential cmake flex bison clang lld git
 ```
 
 ### Option 2: MSYS2
@@ -31,7 +32,7 @@ Install [MSYS2](http://www.msys2.org/)
 In a MSYS2 MinGW64 Shell, run:
 
 ```
-pacman -S make git bison flex mingw-w64-x86_64-gcc \
+pacman -S make cmake git bison flex mingw-w64-x86_64-gcc \
 mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 ```
 
@@ -43,7 +44,7 @@ mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 On macOS with [Homebrew](http://brew.sh/), this should do the job (XCode ships with make and bison and flex):
 
 ```
-brew install llvm
+brew install llvm cmake
 ```
 
 
@@ -52,7 +53,7 @@ brew install llvm
 ### Ubuntu
 
 ```
-sudo apt-get install build-essential flex bison clang lld git
+sudo apt-get install build-essential cmake flex bison clang lld git
 ```
 
 On older versions of Ubuntu, you may need to install lld via a [LLVM nightly package](http://apt.llvm.org/) instead.
@@ -60,5 +61,5 @@ On older versions of Ubuntu, you may need to install lld via a [LLVM nightly pac
 ### Debian
 
 ```
-sudo apt install build-essential flex bison clang llvm lld git
+sudo apt install build-essential cmake flex bison clang llvm lld git
 ```
