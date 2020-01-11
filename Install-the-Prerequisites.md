@@ -59,5 +59,5 @@ sudo apt install build-essential cmake flex bison clang llvm lld git
 ### openSUSE
 
 ```sh
-sudo zypper install make cmake clang bison flex lld git
+sudo zypper install make cmake clang bison flex lld git llvm-devel
 ```
