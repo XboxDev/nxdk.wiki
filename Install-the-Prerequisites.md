@@ -28,8 +28,12 @@ In an MSYS2 shell, run:
 pacman -S make cmake git bison flex mingw-w64-x86_64-gcc mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 ```
 
-#### Note: Using a regular MSYS2 shell will fail later on as the required building system is not supported there.
+You'll need to use the `MSYS MinGW 64-Bit` shell when compiling the library or nxdk-powered applications. You can find a shortcut in your Start Menu or you can type this into a command line:
+```bat
+C:\msys64\msys_shell.cmd -mingw64
+```
 
+Make sure to replace `C:\msys64\` with the location of your MSYS2 installation.
 
 ## macOS
 
