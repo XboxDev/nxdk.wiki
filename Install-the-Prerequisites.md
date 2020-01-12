@@ -22,7 +22,7 @@ For installation instructions, refer to the instructions for Linux for the respe
 
 ### Option 2: MSYS2
 Install **[MSYS2](http://www.msys2.org/)**. <br>
-In a MSYS2 shell, run:
+In an MSYS2 shell, run:
 
 ```sh
 pacman -S make cmake git bison flex mingw-w64-x86_64-gcc mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
