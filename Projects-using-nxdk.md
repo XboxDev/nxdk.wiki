@@ -4,6 +4,7 @@
 |---|---|---|
 | dc27-dooom | Port of the classic first-person-shooter [DOOM](https://en.wikipedia.org/wiki/Doom_(1993_video_game)) to Xbox for [DEFCON 27 CTF](https://www.oooverflow.io/dc-ctf-2019-finals/). | https://github.com/mborgerson/dc27-dooom |
 | Asteroids | A recreation of the classic [asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) video game. | https://github.com/Ryzee119/asteroids/tree/xbox |
+| SDL2 Tetris | A port of [SDL2 Tetris](https://github.com/andwn/sdl2-tetris) to Xbox. | https://github.com/chrisderwahre/sdl2-tetris-xbox |
 | OpenSWE1R | **Unfinished.** Unofficial port of [Star Wars: Episode 1 Racer](https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Racer) using [OpenSWE1R](https://openswe1r.github.io/). | https://github.com/JayFoxRox/openswe1r/pull/43 |
 | Neverball | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [Neverball](https://neverball.org). Tilt the floor to roll a ball through an obstacle course before time runs out. | https://github.com/JayFoxRox/neverball/pull/1 |
 | VVVVVV | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [VVVVVV](https://thelettervsixtim.es/). | https://github.com/JayFoxRox/VVVVVV/pull/1 |
@@ -21,6 +22,7 @@
 | nxdk-rdt | Remote Dev Tool is a tool to remote control an Xbox using memory access and RPC. | https://github.com/XboxDev/nxdk-rdt/ |
 | Xenium-Tools | Xenium-Tools is a tool which allows various [Xenium modchip](https://github.com/Ryzee119/OpenXenium) related things. | https://github.com/Ryzee119/OpenXenium/tree/master/Xenium-Tools |
 | Xbox Kernel Test Suite | Xbox kernel APIs tester, for testing the [Cxbx-Reloaded](http://cxbx-reloaded.co.uk) kernel implementation. | https://github.com/Cxbx-Reloaded/xbox_kernel_test_suite |
+| beep | A tool to control a PC-speaker if attached to the Xbox motherboard (or in [XQEMU](http://xqemu.org)). | https://github.com/0DaveX/beep |
 | xbox-fps-overlay | **Depends on experimental changes to nxdk.** A DXT for development kits, to display the current FPS of D3D applications in the corner of the display. | https://github.com/JayFoxRox/xbox-fps-overlay |
 | nv2a-re | **Superseded by nxdk-rdt and [nv2a-trace](https://github.com/XboxDev/nv2a-trace).** A tool to assist in reverse engineering the NV2A (Xbox GPU). | https://github.com/JayFoxRox/nv2a-re |
 | dump-xbox | **Superseded by nxdk-rdt and [python-scripts](https://github.com/JayFoxRox/xbox-tools/tree/master/python-scripts).** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
