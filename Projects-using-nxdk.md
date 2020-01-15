@@ -23,4 +23,4 @@
 | Xbox Kernel Test Suite | Xbox kernel APIs tester, for testing the [Cxbx-Reloaded](http://cxbx-reloaded.co.uk) kernel implementation. | https://github.com/Cxbx-Reloaded/xbox_kernel_test_suite |
 | xbox-fps-overlay | **Depends on experimental changes to nxdk.** A DXT for development kits, to display the current FPS of D3D applications in the corner of the display. | https://github.com/JayFoxRox/xbox-fps-overlay |
 | nv2a-re | **Superseded by nxdk-rdt.** A tool to assist in reverse engineering the NV2A (Xbox GPU). | https://github.com/JayFoxRox/nv2a-re |
-| dump-xbox | **Superseded by nxdk-rdt and python-scripts.** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
+| dump-xbox | **Superseded by nxdk-rdt and [python-scripts](https://github.com/JayFoxRox/xbox-tools/tree/master/python-scripts).** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
