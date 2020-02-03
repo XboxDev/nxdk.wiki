@@ -6,8 +6,7 @@ You will need the following tools:
 - [make](https://www.gnu.org/software/make/)
 - [CMake](https://cmake.org/)
 - [clang](http://clang.llvm.org/)
-- [bison](https://www.gnu.org/software/bison/)
-- [flex](http://flex.sourceforge.net/)
+- [flex](http://flex.sourceforge.net/) and [bison](https://www.gnu.org/software/bison/)
 - [lld](http://lld.llvm.org/)
 - [Git](http://git-scm.com/)
 
@@ -52,7 +51,9 @@ brew install llvm cmake
 sudo apt install build-essential cmake flex bison clang lld git
 ```
 
-#### Note: On older versions of Ubuntu, you may need to install lld via a **[LLVM nightly package](http://apt.llvm.org/)** instead.
+*Note: On older versions of Ubuntu, you may need to install lld via a **[LLVM nightly package](http://apt.llvm.org/)** instead.*
+
+*Note: On Ubuntu, LLVM 6 will not provide `llvm-lib` correctly. See https://github.com/XboxDev/nxdk/issues/196 for solutions.*
 
 ### Debian
 
