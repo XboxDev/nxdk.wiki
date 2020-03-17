@@ -1,8 +1,9 @@
 **Navigation**
 
 * [[Home]]
-* [[Getting Started]]
 * [[Projects using nxdk]]
+* [[Getting Started]]
+* [[Create an XISO]]
 * [[Source Level Debug with XQEMU]]
 
 ---
