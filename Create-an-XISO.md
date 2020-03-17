@@ -1,7 +1,3 @@
-This is part of the [[Getting Started]] guide. Please read the full guide if you have trouble.
-
----
-
 To generate an ISO file that can be burned to a disc, or passed to the XQEMU
 emulator via the `-drive index=1,media=cdrom,file=/path/to/your.iso` parameter,
 define the `GEN_XISO` variable with the name of the ISO to be created in your
@@ -34,5 +30,5 @@ rm -f $(ISO_DEPS)
 For easy ISO generation, you can also just define it when you run `make`:
 
 ```
-make -C samples/0ldskoo1 GEN_XISO=0ldskoo1.iso
+make -C samples/hello GEN_XISO=hello.iso
 ```
