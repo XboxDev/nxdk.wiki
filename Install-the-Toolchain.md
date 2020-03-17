@@ -10,8 +10,9 @@ cd nxdk
 git submodule init && git submodule update --recursive
 ```
 
-Or if your version of git is recent and supports recursive cloning, you can use this single command instead:
+Or if your version of git is recent and supports recursive cloning, you can use these commands instead:
 
 ```
 git clone --recursive https://github.com/XboxDev/nxdk.git
+cd nxdk
 ```
