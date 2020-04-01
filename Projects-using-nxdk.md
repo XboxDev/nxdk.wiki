@@ -27,3 +27,12 @@
 | xbox-fps-overlay | **Depends on experimental changes to nxdk.** A DXT for development kits, to display the current FPS of D3D applications in the corner of the display. | https://github.com/JayFoxRox/xbox-fps-overlay |
 | nv2a-re | **Superseded by nxdk-rdt and [nv2a-trace](https://github.com/XboxDev/nv2a-trace).** A tool to assist in reverse engineering the NV2A (Xbox GPU). | https://github.com/JayFoxRox/nv2a-re |
 | dump-xbox | **Superseded by nxdk-rdt and [python-scripts](https://github.com/JayFoxRox/xbox-tools/tree/master/python-scripts).** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
+
+## Libraries
+
+We encourage users to upstream their libraries to nxdk. However, some libraries are currently unfinished and aren't included yet. You can help by working on these libraries (discussing design / finalizing implementation).
+
+| Title | Description | Link |
+|---|---|---|
+| XGU | Higher level GPU abstraction libraries to abstract or replace pbkit. | https://github.com/dracc/nxdk/pull/4 |
+| nxdk-libyuv | Variant of libyuv from 2011, before MMX was removed (in eaedc1d), with enhancements for MMX and bugfixes; name-change pending. Intended for video playback and GPU video overlays. | https://github.com/JayFoxRox/nxdk-libyuv |
