@@ -32,6 +32,7 @@
 | Xbox Kernel Test Suite | Xbox kernel APIs tester, for testing the [Cxbx-Reloaded](http://cxbx-reloaded.co.uk) kernel implementation. | https://github.com/Cxbx-Reloaded/xbox_kernel_test_suite |
 | beep | A tool to control a PC-speaker if attached to the Xbox motherboard (or in [XQEMU](http://xqemu.org)). | https://github.com/0DaveX/beep |
 | xbox-fps-overlay | **Depends on experimental changes to nxdk.** A DXT for development kits, to display the current FPS of D3D applications in the corner of the display. | https://github.com/JayFoxRox/xbox-fps-overlay |
+| CheatX | **Depends on experimental changes to nxdk.** A DXT cheat plugin to search memory, and create/load cheats. | https://github.com/Voxel9/CheatX |
 | nv2a-re | **Superseded by nxdk-rdt and [nv2a-trace](https://github.com/XboxDev/nv2a-trace).** A tool to assist in reverse engineering the NV2A (Xbox GPU). | https://github.com/JayFoxRox/nv2a-re |
 | dump-xbox | **Superseded by nxdk-rdt and [python-scripts](https://github.com/JayFoxRox/xbox-tools/tree/master/python-scripts).** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
 
