@@ -2,17 +2,10 @@ This is part of the [[Getting Started]] guide. Please read the full guide if you
 
 ---
 
-Run the following commands in your shell:
+Run the following commands in your shell to download and install nxdk:
 
 ```
-git clone https://github.com/XboxDev/nxdk.git
-cd nxdk
-git submodule init && git submodule update --recursive
-```
-
-Or if your version of git is recent and supports recursive cloning, you can use these commands instead:
-
-```
-git clone --recursive https://github.com/XboxDev/nxdk.git
+git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/XboxDev/nxdk.git
 cd nxdk
 ```
+
