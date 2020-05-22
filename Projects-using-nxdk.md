@@ -10,7 +10,8 @@
 | VVVVVV | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [VVVVVV](https://thelettervsixtim.es/). | https://github.com/JayFoxRox/VVVVVV/pull/1 |
 | Heart of Darkness | Unofficial port of [Heart of Darkness](https://en.wikipedia.org/wiki/Heart_of_Darkness_(video_game)) using [an existing console port](https://github.com/usineur/hode) based on [hode](http://cyxdown.free.fr/hode/). | https://github.com/JayFoxRox/hode/pull/1 |
 | Crystal Caves | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [Crystal Caves](https://en.wikipedia.org/wiki/Crystal_Caves) using [OpenCrystalCaves](https://github.com/gurka/OpenCrystalCaves). | https://github.com/JayFoxRox/OpenCrystalCaves/pull/1 |
-| Prince of Persia | **Unfinished, but mostly playable.** Port of [SDLPoP](https://github.com/NagyD/SDLPoP); an open-source port of Prince of Persia, based on the disassembly of the DOS version.| https://github.com/Ryzee119/SDLPoPX |
+| Prince of Persia | Port of [SDLPoP](https://github.com/NagyD/SDLPoP); an open-source port of Prince of Persia, based on the disassembly of the DOS version.| https://github.com/Ryzee119/SDLPoPX |
+| Commander Keen 4,5,6 | **Requires an official game copy.** Port of [omnispeak](https://github.com/sulix/omnispeak/); A reimplementation of "Commander Keen in Goodbye Galaxy!". A pixel-perfect, bug-for-bug clone of the original games. | https://github.com/Ryzee119/omnispeak |
 
 ## Emulators
 
