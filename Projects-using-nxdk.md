@@ -12,6 +12,7 @@
 | Crystal Caves | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [Crystal Caves](https://en.wikipedia.org/wiki/Crystal_Caves) using [OpenCrystalCaves](https://github.com/gurka/OpenCrystalCaves). | https://github.com/JayFoxRox/OpenCrystalCaves/pull/1 |
 | Prince of Persia | Port of [SDLPoP](https://github.com/NagyD/SDLPoP); an open-source port of Prince of Persia, based on the disassembly of the DOS version.| https://github.com/Ryzee119/SDLPoPX |
 | Commander Keen 4,5,6 | **Requires an official game copy.** Port of [omnispeak](https://github.com/sulix/omnispeak/); A reimplementation of "Commander Keen in Goodbye Galaxy!". A pixel-perfect, bug-for-bug clone of the original games. | https://github.com/Ryzee119/omnispeak |
+| OpenTyrian | Port of [opentyrian](https://github.com/opentyrian/opentyrian/tree/sdl2); An open-source port of the arcade-style vertical scrolling shooter DOS game Tyrian". | https://github.com/Ryzee119/opentyrian |
 
 ## Emulators
 
