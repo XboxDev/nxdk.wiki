@@ -1,7 +1,7 @@
 nxdk stills needs a lot of love and if you want to contribute there are some points which need attention.
 
-[Please look at our existing issues, feature requests and bug reports](https://github.com/XboxDev/nxdk/issues).<br>
-[You can also help us by reviewing open Pull Requests](https://github.com/XboxDev/nxdk/pulls).
+Please look at [our existing issues, feature requests and bug reports](https://github.com/XboxDev/nxdk/issues).<br>
+You can also help us by reviewing [open Pull Requests](https://github.com/XboxDev/nxdk/pulls).
 
 ---
 
