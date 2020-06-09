@@ -18,6 +18,7 @@
 | Title | Description | Link |
 |---|---|---|
 | Teo-ng | A Thomson TO8D emulator (with a virtual keyboard) | http://www.teo-ng.com |
+| Peanut-GB | A high speed and portable Game Boy (DMG) emulator | https://github.com/Ryzee119/Peanut-GB/tree/xbox/port/xbox |
 
 ## Dashboards
 
