@@ -3,14 +3,13 @@
 | Title | Description | Link |
 |---|---|---|
 | dc27-dooom | Port of the classic first-person-shooter [DOOM](https://en.wikipedia.org/wiki/Doom_(1993_video_game)) ([chocolate-doom](https://www.chocolate-doom.org/)) to Xbox for [DEFCON 27 CTF](https://www.oooverflow.io/dc-ctf-2019-finals/). | https://github.com/mborgerson/dc27-dooom |
-| Asteroids | A recreation of the classic [asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)) video game. | https://github.com/Ryzee119/asteroids/tree/xbox |
 | SDL2 Tetris | A port of [SDL2 Tetris](https://github.com/andwn/sdl2-tetris) to Xbox. | https://github.com/chrisderwahre/sdl2-tetris-xbox/tree/nxdk |
 | OpenSWE1R | **Unfinished.** Unofficial port of [Star Wars: Episode 1 Racer](https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Racer) using [OpenSWE1R](https://openswe1r.github.io/). | https://github.com/JayFoxRox/openswe1r/pull/43 |
 | Neverball | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [Neverball](https://neverball.org). Tilt the floor to roll a ball through an obstacle course before time runs out. | https://github.com/JayFoxRox/neverball/pull/1 |
 | VVVVVV | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [VVVVVV](https://thelettervsixtim.es/). | https://github.com/JayFoxRox/VVVVVV/pull/1 |
 | Heart of Darkness | Unofficial port of [Heart of Darkness](https://en.wikipedia.org/wiki/Heart_of_Darkness_(video_game)) using [an existing console port](https://github.com/usineur/hode) based on [hode](http://cyxdown.free.fr/hode/). | https://github.com/JayFoxRox/hode/pull/1 |
-| Prince of Persia | Port of [SDLPoP](https://github.com/NagyD/SDLPoP); an open-source port of Prince of Persia, based on the disassembly of the DOS version.| https://github.com/Ryzee119/SDLPoPX |
-| Commander Keen 4,5,6 | **Requires an official game copy.** Port of [omnispeak](https://github.com/sulix/omnispeak/); A reimplementation of "Commander Keen in Goodbye Galaxy!". A pixel-perfect, bug-for-bug clone of the original games. | https://github.com/Ryzee119/omnispeak |
+| Prince of Persia | Port of [SDLPoP](https://github.com/NagyD/SDLPoP); An open-source port of Prince of Persia, based on the disassembly of the DOS version.| https://github.com/Ryzee119/SDLPoPX |
+| Commander Keen 4,5,6 | Port of [omnispeak](https://github.com/sulix/omnispeak/); A reimplementation of "Commander Keen in Goodbye Galaxy!". A pixel-perfect, bug-for-bug clone of the original games. | https://github.com/Ryzee119/omnispeak |
 | OpenTyrian | Port of [opentyrian](https://github.com/opentyrian/opentyrian/tree/sdl2); An open-source port of the arcade-style vertical scrolling shooter DOS game Tyrian". | https://github.com/Ryzee119/opentyrian |
 
 ## Emulators
