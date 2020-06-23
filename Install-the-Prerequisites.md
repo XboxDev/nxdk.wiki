@@ -66,3 +66,9 @@ sudo apt install build-essential cmake flex bison clang llvm lld git
 ```sh
 sudo zypper install make cmake clang bison flex lld git llvm-devel
 ```
+
+### Alpine
+
+```sh
+apk add build-base cmake clang bison flex lld git llvm 
+```
