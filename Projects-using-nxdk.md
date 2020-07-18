@@ -11,6 +11,7 @@
 | Prince of Persia | Port of [SDLPoP](https://github.com/NagyD/SDLPoP); An open-source port of Prince of Persia, based on the disassembly of the DOS version.| https://github.com/Ryzee119/SDLPoPX |
 | Commander Keen 4,5,6 | Port of [omnispeak](https://github.com/sulix/omnispeak/); A reimplementation of "Commander Keen in Goodbye Galaxy!". A pixel-perfect, bug-for-bug clone of the original games. | https://github.com/Ryzee119/omnispeak |
 | OpenTyrian | Port of [opentyrian](https://github.com/opentyrian/opentyrian/tree/sdl2); An open-source port of the arcade-style vertical scrolling shooter DOS game Tyrian". | https://github.com/Ryzee119/opentyrian |
+| Cosmo's Cosmic Adventure | Port of [cosmo-engine](https://github.com/yuv422/cosmo-engine); A new game engine for playing [Cosmo's Cosmic Adventure](https://3drealms.com/catalog/cosmos-cosmic-adventure_37/). | https://github.com/Ryzee119/cosmo-engine |
 
 ## Emulators
 
