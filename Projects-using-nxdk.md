@@ -39,8 +39,7 @@
 | CheatX | **Depends on experimental changes to nxdk.** A DXT cheat plugin to search memory, and create/load cheats. | https://github.com/Voxel9/CheatX |
 | nv2a-re | **Superseded by nxdk-rdt and [nv2a-trace](https://github.com/XboxDev/nv2a-trace).** A tool to assist in reverse engineering the NV2A (Xbox GPU). | https://github.com/JayFoxRox/nv2a-re |
 | dump-xbox | **Superseded by nxdk-rdt and [python-scripts](https://github.com/JayFoxRox/xbox-tools/tree/master/python-scripts).** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
-| backup.c | Tool to dump the eeprom & config sector of your HDD (_probably doesn't work on softmods?_) | https://gist.github.com/GXTX/3bd63bc3d67e50aab27bb6d0c71e3ba3 |
-| lvgl-sdl | An SDL/nxdk wrapper for the Light and Versatile Graphics Library [lvgl.io](https://lvgl.io/). | https://github.com/Ryzee119/lvgl-sdl | 
+| backup.c | Tool to dump the eeprom & config sector of your HDD (_probably doesn't work on softmods?_) | https://gist.github.com/GXTX/3bd63bc3d67e50aab27bb6d0c71e3ba3 | 
 
 ## Libraries
 
@@ -53,3 +52,4 @@ We encourage users to upstream their libraries to nxdk. However, some libraries 
 | nxdk-libyuv | Variant of libyuv from 2011, before MMX was removed (in eaedc1d), with enhancements for MMX and bugfixes; name-change pending. Intended for video playback and GPU video overlays. | https://github.com/JayFoxRox/nxdk-libyuv |
 | micropython | A very basic port of micropython. | https://github.com/JayFoxRox/micropython/pull/1 |
 | PH7 | Port of a very functional PHP5 compiler and virtual machine. (note some limitations) | https://github.com/JayFoxRox/nxdk/pull/81 |
+| lvgl-sdl | An SDL/nxdk wrapper for the Light and Versatile Graphics Library [lvgl.io](https://lvgl.io/). | https://github.com/Ryzee119/lvgl-sdl |
