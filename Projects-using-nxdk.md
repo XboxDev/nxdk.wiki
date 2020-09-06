@@ -40,6 +40,7 @@
 | nv2a-re | **Superseded by nxdk-rdt and [nv2a-trace](https://github.com/XboxDev/nv2a-trace).** A tool to assist in reverse engineering the NV2A (Xbox GPU). | https://github.com/JayFoxRox/nv2a-re |
 | dump-xbox | **Superseded by nxdk-rdt and [python-scripts](https://github.com/JayFoxRox/xbox-tools/tree/master/python-scripts).** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
 | backup.c | Tool to dump the eeprom & config sector of your HDD (_probably doesn't work on softmods?_) | https://gist.github.com/GXTX/3bd63bc3d67e50aab27bb6d0c71e3ba3 |
+| lvgl-sdl | An SDL/NXDK wrapper for the Light and Versatile Graphics Library [lvgl.io](https://lvgl.io/). | https://github.com/Ryzee119/lvgl-sdl | 
 
 ## Libraries
 
