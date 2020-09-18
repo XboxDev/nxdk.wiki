@@ -12,7 +12,7 @@
 | Commander Keen 4,5,6 | Port of [omnispeak](https://github.com/sulix/omnispeak/); A reimplementation of "Commander Keen in Goodbye Galaxy!". A pixel-perfect, bug-for-bug clone of the original games. | https://github.com/Ryzee119/omnispeak |
 | OpenTyrian | Port of [opentyrian](https://github.com/opentyrian/opentyrian/tree/sdl2); An open-source port of the arcade-style vertical scrolling shooter DOS game Tyrian". | https://github.com/Ryzee119/opentyrian |
 | Cosmo's Cosmic Adventure | Port of [cosmo-engine](https://github.com/yuv422/cosmo-engine); A new game engine for playing [Cosmo's Cosmic Adventure](https://3drealms.com/catalog/cosmos-cosmic-adventure_37/). | https://github.com/Ryzee119/cosmo-engine |
-| rsbsPLUS-xboxen | Joke port of the first V.Smile homebrew [rsbs](https://github.com/JayFoxRox/vsmile-rom) (Red sphere Blue sphere). | [https://github.com/lorecast162/rsbsPLUS-xboxen](https://github.com/lorecast162/rsbsPLUS-xboxen) |
+| rsbsPLUS-xboxen | Joke port of the first V.Smile homebrew [rsbs](https://github.com/JayFoxRox/vsmile-rom) (Red sphere Blue sphere). | [https://github.com/lorecast162/rsbsPLUS-xboxen](https://github.com/rsbsPLUS-org/rsbsPLUS-xboxen) |
 
 ## Emulators
 
