@@ -48,7 +48,7 @@ brew install llvm cmake
 ### Ubuntu
 
 ```sh
-sudo apt install build-essential cmake flex bison clang lld git
+sudo apt install build-essential cmake flex bison clang lld git llvm
 ```
 
 *Note: On older versions of Ubuntu, you may need to install lld via a **[LLVM nightly package](http://apt.llvm.org/)** instead.*
