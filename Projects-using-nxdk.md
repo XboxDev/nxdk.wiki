@@ -32,7 +32,7 @@
 | Title | Description | Link |
 |---|---|---|
 | nxdk-rdt | Remote Dev Tool is a tool to remote control an Xbox using memory access and RPC. | https://github.com/XboxDev/nxdk-rdt/ |
-| Xenium-Tools | Xenium-Tools is a tool which allows various [Xenium modchip](https://github.com/Ryzee119/OpenXenium) related things. | https://github.com/Ryzee119/OpenXenium/tree/master/Xenium-Tools |
+| Xenium-Tools | A tool that perform some basic functions to support the [OpenXenium](https://github.com/Ryzee119/OpenXenium) modchip on the Original Xbox console. | https://github.com/Ryzee119/Xenium-Tools |
 | Xbox Kernel Test Suite | Xbox kernel APIs tester, for testing the [Cxbx-Reloaded](http://cxbx-reloaded.co.uk) kernel implementation. | https://github.com/Cxbx-Reloaded/xbox_kernel_test_suite |
 | beep | A tool to control a PC-speaker if attached to the Xbox motherboard (or in [XQEMU](http://xqemu.org)). | https://github.com/0DaveX/beep |
 | xbox-fps-overlay | **Depends on experimental changes to nxdk.** A DXT for development kits, to display the current FPS of D3D applications in the corner of the display. | https://github.com/JayFoxRox/xbox-fps-overlay |
