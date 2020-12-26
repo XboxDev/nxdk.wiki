@@ -15,24 +15,24 @@ You will find platform specific instructions to install these below.
 ## Windows
 
 ### Option 1: Windows subsystem for Linux (Windows 10 only)
-Make sure to install the **Windows Subsystem for Linux**.
-If you haven't installed it yet, you can follow **[Microsoft's guide](https://docs.microsoft.com/en-us/windows/wsl/install-win10)**. <br>
+Make sure to install the **Windows Subsystem for Linux**.  
+If you haven't installed it yet, you can follow **[Microsoft's guide](https://docs.microsoft.com/en-us/windows/wsl/install-win10)**. 
 For installation instructions, refer to the instructions for Linux for the respective distribution.
 
 ### Option 2: MSYS2
-Install **[MSYS2](http://www.msys2.org/)**. <br>
+Install **[MSYS2](http://www.msys2.org/)**.  
 In an MSYS2 shell, run:
 
 ```sh
 pacman -S make cmake git bison flex mingw-w64-x86_64-gcc mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
 ```
 
-You'll need to use the `MSYS MinGW 64-Bit` shell when compiling the library or nxdk-powered applications. You can find a shortcut in your Start Menu or you can type this into a command line:
+You'll need to use the `MSYS MinGW 64-Bit` shell when compiling the library or nxdk-powered applications.  
+If you want to execute a command within a command line or PowerShell window, use the following command:
 ```bat
-C:\msys64\msys_shell.cmd -mingw64
+C:\msys64\msys2_shell.cmd -no-start -here -defterm -mingw64 -c <command>
 ```
-
-Make sure to replace `C:\msys64\` with the location of your MSYS2 installation.
+Make sure to replace `C:\msys64\` with the location of your MSYS2 installation, and `<command>` with the command you want to run, i.e `make`.
 
 ## macOS
 
@@ -42,7 +42,6 @@ You can install the prerequisites with **[Homebrew](http://brew.sh/)**, this sho
 brew install llvm cmake
 ```
 
-
 ## Linux
 
 ### Ubuntu
@@ -51,8 +50,7 @@ brew install llvm cmake
 sudo apt install build-essential cmake flex bison clang lld git llvm
 ```
 
-*Note: On older versions of Ubuntu, you may need to install lld via a **[LLVM nightly package](http://apt.llvm.org/)** instead.*
-
+*Note: On older versions of Ubuntu, you may need to install lld via a **[LLVM nightly package](http://apt.llvm.org/)** instead.*  
 *Note: On Ubuntu, LLVM 6 will not provide `llvm-lib` correctly. See https://github.com/XboxDev/nxdk/issues/196 for solutions.*
 
 ### Debian
