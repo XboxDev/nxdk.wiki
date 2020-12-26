@@ -32,7 +32,8 @@ If you want to execute a command within a command line or PowerShell window, use
 ```bat
 C:\msys64\msys2_shell.cmd -no-start -here -defterm -mingw64 -c <command>
 ```
-Make sure to replace `C:\msys64\` with the location of your MSYS2 installation, and `<command>` with the command you want to run, i.e `make`.
+Make sure to replace `C:\msys64\` with the location of your MSYS2 installation, and `<command>` with the command you want to run, i.e `make`.  
+Note that multiple arguments require you to put the entire command you're putting in place of `<command>` in quotation marks.
 
 ## macOS
 
