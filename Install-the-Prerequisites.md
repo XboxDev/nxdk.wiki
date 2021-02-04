@@ -48,7 +48,7 @@ brew install llvm cmake
 ### Ubuntu
 
 ```sh
-sudo apt install build-essential cmake flex bison clang lld git llvm
+apt install build-essential cmake flex bison clang lld git llvm
 ```
 
 *Note: On older versions of Ubuntu, you may need to install lld via a **[LLVM nightly package](http://apt.llvm.org/)** instead.*  
@@ -57,13 +57,13 @@ sudo apt install build-essential cmake flex bison clang lld git llvm
 ### Debian
 
 ```sh
-sudo apt install build-essential cmake flex bison clang llvm lld git
+apt install build-essential cmake flex bison clang llvm lld git
 ```
  
 ### openSUSE
 
 ```sh
-sudo zypper install make cmake clang bison flex lld git llvm-devel
+zypper install make cmake clang bison flex lld git llvm-devel
 ```
 
 ### Alpine
@@ -71,3 +71,11 @@ sudo zypper install make cmake clang bison flex lld git llvm-devel
 ```sh
 apk add build-base cmake clang bison flex lld git llvm 
 ```
+
+### Arch Linux
+
+```sh
+pacman -Syu --needed make cmake clang bison flex llvm lld git
+```
+
+Remember that, for Unix-based systems, you usually need root (or equivalent) permissions to install packages; either log in as root or use utilities like `sudo`.
