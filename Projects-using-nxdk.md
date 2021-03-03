@@ -47,7 +47,7 @@ We encourage users to upstream their libraries to nxdk. However, some libraries 
 
 | Title | Description | Link |
 |---|---|---|
-| XGU | Higher level GPU abstraction libraries to abstract or replace pbkit. | https://github.com/dracc/nxdk/pull/4 |
+| XGU | Higher level GPU abstraction libraries to abstract or replace pbkit. | https://github.com/dracc/xgu |
 | xgu-gl | A naive implementation of a subset of OpenGL using XGU as backend. It's not intended to be a fully functional implementation of OpenGL. The code must be adapted for use in actual projects. | https://github.com/JayFoxRox/xgu-gl |
 | nxdk-libyuv | Variant of libyuv from 2011, before MMX was removed (in eaedc1d), with enhancements for MMX and bugfixes; name-change pending. Intended for video playback and GPU video overlays. | https://github.com/JayFoxRox/nxdk-libyuv |
 | micropython | A very basic port of micropython. | https://github.com/JayFoxRox/micropython/pull/1 |
