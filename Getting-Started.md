@@ -3,5 +3,6 @@ This guide will help you to install the open-source nxdk toolchain, so you can w
 1. [[Install the Prerequisites]]
 2. [[Install the Toolchain]]
 3. [[Build a Sample]]
+4. [[Libraries and advanced build configuration]]
 
 You can debug your software via [[Source Level Debug with XQEMU]].
