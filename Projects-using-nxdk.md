@@ -2,7 +2,7 @@
 
 | Title | Description | Link |
 |---|---|---|
-| dc27-dooom | Port of the classic first-person-shooter [DOOM](https://en.wikipedia.org/wiki/Doom_(1993_video_game)) ([chocolate-doom](https://www.chocolate-doom.org/)) to Xbox for [DEFCON 27 CTF](https://www.oooverflow.io/dc-ctf-2019-finals/). | https://github.com/mborgerson/dc27-dooom |
+| dc27-doom | Port of the classic first-person-shooter [DOOM](https://en.wikipedia.org/wiki/Doom_(1993_video_game)) ([chocolate-doom](https://www.chocolate-doom.org/)) to Xbox for [DEFCON 27 CTF](https://www.oooverflow.io/dc-ctf-2019-finals/). | https://github.com/mborgerson/dc27-dooom |
 | SDL2 Tetris | A port of [SDL2 Tetris](https://github.com/andwn/sdl2-tetris) to Xbox. | https://github.com/chrisderwahre/sdl2-tetris-xbox/tree/nxdk |
 | OpenSWE1R | **Unfinished.** Unofficial port of [Star Wars: Episode 1 Racer](https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Racer) using [OpenSWE1R](https://openswe1r.github.io/). | https://github.com/JayFoxRox/openswe1r/pull/43 |
 | Neverball | **Unfinished.** **Depends on experimental changes to nxdk.** Unofficial port of [Neverball](https://neverball.org). Tilt the floor to roll a ball through an obstacle course before time runs out. | https://github.com/JayFoxRox/neverball/pull/1 |
