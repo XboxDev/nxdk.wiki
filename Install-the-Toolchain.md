@@ -8,4 +8,6 @@ Run the following commands in your shell to download and install nxdk:
 git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/XboxDev/nxdk.git
 cd nxdk
 ```
+## Next
+Continue **[here](https://github.com/XboxDev/nxdk/wiki/Build-a-Sample)**
 
