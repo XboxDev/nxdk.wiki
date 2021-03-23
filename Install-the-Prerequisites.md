@@ -79,3 +79,8 @@ pacman -Syu --needed make cmake clang bison flex llvm lld git
 ```
 
 Remember that, for Unix-based systems, you usually need root (or equivalent) permissions to install packages; either log in as root or use utilities like `sudo`.
+
+
+## Next
+
+Continue **[here](https://github.com/XboxDev/nxdk/wiki/Install-the-Toolchain)**
