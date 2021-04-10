@@ -1,4 +1,6 @@
-Since nxdk is composed of many different parts, not everything is under the same license. This page hopes to list what licenses each component is under as accurately as possible. 
+Since nxdk is composed of many different parts, not everything is under the same license. This page hopes to provide a brief overview for the current version of nxdk.
+
+**Disclaimer: none of the information on this page may be accurate as the nxdk changes, or if you use an older version of the nxdk. Therefore caution should be taken to see what licenses are in affect for your given version of the nxdk.**
 
 # Library Folder
 ## Hal
