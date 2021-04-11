@@ -4,28 +4,28 @@ Since nxdk is composed of many different parts, not everything is under the same
 
 # Library Folder
 ## Hal
-* audio.c -> foundation from Cromwell audio driver which is **GPL 2.0**
-* audio.h -> Base code from OpenXDK therefore **GPL 2.0**
-* debug.c -> Base code from OpenXDK therefore **GPL 2.0**
-* debug.h -> Base code from OpenXDK therefore **GPL 2.0**
-* fileio.c -> Base code from OpenXDK therefore **GPL 2.0**
-* fileio.h -> Base code from OpenXDK therefore **GPL 2.0**
-* font_sasteroids2.h -> from svgalib.org
-* font_terminal.h -> public domain
-* font_unscii_16.h -> public domain
-* input.c -> Base code from OpenXDK therefore **GPL 2.0**
-* input.h -> Base code from OpenXDK therefore **GPL 2.0**
-* io.c -> Base code from OpenXDK therefore **GPL 2.0**
-* io.h -> Base code from OpenXDK therefore **GPL 2.0**
-* keyboard.h -> Base code from OpenXDK therefore **GPL 2.0**
-* led.c -> copyright and related rights waived by Lucas Eriksson via **CC0**
+* audio.c &rarr; foundation from Cromwell audio driver which is **GPL 2.0**
+* audio.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* debug.c &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* debug.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* fileio.c &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* fileio.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* font_sasteroids2.h &rarr; from svgalib.org
+* font_terminal.h &rarr; public domain
+* font_unscii_16.h &rarr; public domain
+* input.c &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* input.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* io.c &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* io.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* keyboard.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* led.c &rarr; copyright and related rights waived by Lucas Eriksson via **CC0**
 * led.h
-* mouse.h -> Base code from OpenXDK therefore **GPL 2.0**
-* pad.h -> Base code from OpenXDK therefore **GPL 2.0**
-* video.c -> Base code from OpenXDK therefore **GPL 2.0**
-* video.h -> Base code from OpenXDK therefore **GPL 2.0**
-* xbox.c -> Base code from OpenXDK therefore **GPL 2.0**
-* xbox.h -> Base code from OpenXDK therefore **GPL 2.0**
+* mouse.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* pad.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* video.c &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* video.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* xbox.c &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* xbox.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
 
 ## libcxx 
 Under **Apache 2.0**
@@ -46,49 +46,49 @@ Under **Academic Free License V2**
 Under **MIT License** unless otherwise noted
 
 ## pbkit
-* nv20_shader.h -> from renouveau (GPL)
-* nv_objects.h -> from renouvau (GPL)
-* nv_regs.h -> Can't find license information
-* outer.h -> based on nv10reg.h and maybe from video.h
-* pbkit.c -> **LGPL V2.1** 
-* pbkit.h -> **LGPL V2.1**
+* nv20_shader.h &rarr; from renouveau (GPL)
+* nv_objects.h &rarr; from renouvau (GPL)
+* nv_regs.h &rarr; Can't find license information
+* outer.h &rarr; based on nv10reg.h and maybe from video.h
+* pbkit.c &rarr; **LGPL V2.1** 
+* pbkit.h &rarr; **LGPL V2.1**
 
 ## pdclib 
 Under **CC0**
 
 ## sdl
-* SDL2 -> **zlib License**
-* SDL2_image -> **zlib License** 
-* SDL2_ttf -> zlib License**
-* ft2build.h -> **FreeType Project LICENSE**
-* ftmodule.h -> **FreeType Project LICENSE**
-* ftoption.h -> **FreeType Project LICENSE**
+* SDL2 &rarr; **zlib License**
+* SDL2_image &rarr; **zlib License** 
+* SDL2_ttf &rarr; **zlib License**
+* ft2build.h &rarr; **FreeType Project LICENSE**
+* ftmodule.h &rarr; **FreeType Project LICENSE**
+* ftoption.h &rarr; **FreeType Project LICENSE**
 
 ## usb
-* core -> Base code from OpenXDK therefore **GPL 2.0**
-* host -> Base code from OpenXDK therefore **GPL 2.0**
-* include -> Base code from OpenXDK therefore **GPL 2.0**
-* misc -> Base code from OpenXDK therefore **GPL 2.0**
-* sys -> Base code from OpenXDK therefore **GPL 2.0**
-* bulk.h -> Base code from OpenXDK therefore **GPL 2.0**
-* hub.h -> Base code from OpenXDK therefore **GPL 2.0**
-* ochi.h -> Base code from OpenXDK therefore **GPL 2.0**
-* usb_wrapper.h -> Base code from OpenXDK therefore **GPL 2.0**
+* core &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* host &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* include &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* misc &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* sys &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* bulk.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* hub.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* ochi.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
+* usb_wrapper.h &rarr; Base code from OpenXDK therefore **GPL 2.0**
 
 ## winapi 
 Under **MIT License** unless otherwise noted
 
 ## xboxkrnl
-* libxboxkrnl.lib -> Made with xboxkernl.exe.def
-* ntstatus.h -> **CC0**
-* xboxdef.h -> **CC0**
-* xboxkrnl.exe.def -> **CC0**
-* xboxkernl.h -> **CC0**
+* libxboxkrnl.lib &rarr; Made with xboxkernl.exe.def
+* ntstatus.h &rarr; **CC0**
+* xboxdef.h &rarr; **CC0**
+* xboxkrnl.exe.def &rarr; **CC0**
+* xboxkernl.h &rarr; **CC0**
 
 ## xboxrt
-* c_runtime -> **BSD-like** and **MIT License**
-* libc_extensions -> **MIT** 
-* vcruntime -> **MIT** unless otherwise noted
+* c_runtime &rarr; **BSD-like** and **MIT License**
+* libc_extensions &rarr; **MIT** 
+* vcruntime &rarr; **MIT** unless otherwise noted
 
 ## zlib 
 Under **zlib License**
