@@ -49,6 +49,7 @@ We encourage users to upstream their libraries to nxdk. However, some libraries 
 |---|---|---|
 | XGU | Higher level GPU abstraction libraries to abstract or replace pbkit. | https://github.com/dracc/xgu |
 | xgu-gl | A naive implementation of a subset of OpenGL using XGU as backend. It's not intended to be a fully functional implementation of OpenGL. The code must be adapted for use in actual projects. | https://github.com/JayFoxRox/xgu-gl |
+| pbgl | pbGL is a partial implementation of OpenGL 1.x for the Xbox using NXDK and PBKit. It's partially based on xgu-gl by JayFoxRox. | https://github.com/fgsfdsfgs/pbgl |
 | nxdk-libyuv | Variant of libyuv from 2011, before MMX was removed (in eaedc1d), with enhancements for MMX and bugfixes; name-change pending. Intended for video playback and GPU video overlays. | https://github.com/JayFoxRox/nxdk-libyuv |
 | micropython | A very basic port of micropython. | https://github.com/JayFoxRox/micropython/pull/1 |
 | PH7 | Port of a very functional PHP5 compiler and virtual machine. (note some limitations) | https://github.com/JayFoxRox/nxdk/pull/81 |
