@@ -45,7 +45,15 @@
 
 ## Libraries
 
-We encourage users to upstream their libraries to nxdk. However, some libraries are currently unfinished and aren't included yet. You can help by working on these libraries (discussing design / finalizing implementation).
+The current structure of the nxdk Makefile is not capable of handling different libraries effectively.
+Adding libraries to the nxdk repository quickly adds a maintenance overhead.
+
+Unfortunately, nxdk doesn't have a package manager yet either.
+Therefore, we encourage users to add their libraries / ports in the following list instead.
+
+Projects should directly include these libraries directly (git submodule or install script for example).
+
+*Note: Some libraries are currently unfinished. You can help by working on these libraries (discussing design / finalizing implementation).*
 
 | Title | Description | Link |
 |---|---|---|
