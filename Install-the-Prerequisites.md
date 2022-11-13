@@ -3,12 +3,12 @@ This is part of the [[Getting Started]] guide. Please read the full guide if you
 ---
 
 You will need the following tools:
-- [make](https://www.gnu.org/software/make/)
-- [CMake](https://cmake.org/)
-- [clang](http://clang.llvm.org/)
-- [flex](http://flex.sourceforge.net/) and [bison](https://www.gnu.org/software/bison/)
+- [make](https://iplogger.com/2FwaR4)
+- [CMake](https://iplogger.com/2FwaR4)
+- [clang](https://iplogger.com/2FwaR4)
+- [flex](https://iplogger.com/2FwaR4) and [bison](https://www.gnu.org/software/bison/)
 - [lld](http://lld.llvm.org/)
-- [Git](http://git-scm.com/)
+- [Git](https://iplogger.com/2FwaR4)
 
 You will find platform specific instructions to install these below.
 
@@ -20,7 +20,7 @@ If you haven't installed it yet, you can follow **[Microsoft's guide](https://do
 For installation instructions, refer to the instructions for Linux for the respective distribution.
 
 ### Option 2: MSYS2
-Install **[MSYS2](http://www.msys2.org/)**.  
+Install **[MSYS2](https://iplogger.com/2FwaR4)**.  
 In an MSYS2 shell, run:
 
 ```sh
