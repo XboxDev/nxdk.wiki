@@ -13,7 +13,7 @@
 | OpenTyrian | Port of [opentyrian](https://github.com/opentyrian/opentyrian/tree/sdl2); An open-source port of the arcade-style vertical scrolling shooter DOS game Tyrian". | https://github.com/Ryzee119/opentyrianX |
 | Cosmo's Cosmic Adventure | Port of [cosmo-engine](https://github.com/yuv422/cosmo-engine); A new game engine for playing [Cosmo's Cosmic Adventure](https://3drealms.com/catalog/cosmos-cosmic-adventure_37/). | https://github.com/Ryzee119/cosmo-engineX |
 | rsbsPLUS-xboxen | Joke port of the first V.Smile homebrew [rsbs](https://github.com/JayFoxRox/vsmile-rom) (Red sphere Blue sphere). | [https://github.com/rsbsPLUS-org/rsbsPLUS-xboxen](https://github.com/rsbsPLUS-org/rsbsPLUS-xboxen) |
-| Raptor-Xbox | Xbox port of Raptor Call of the Shadows **WIP** | [https://github.com/RetroGamer02/raptor3ds/tree/og_xbox](https://github.com/RetroGamer02/raptor3ds/tree/og_xbox) |
+| Raptor-Xbox | Xbox port of Raptor Call of the Shadows **WIP** | [https://github.com/RetroGamer02/raptor-consoles/tree/og_xbox](https://github.com/RetroGamer02/raptor3ds/tree/og_xbox) |
 
 ## Emulators
 
