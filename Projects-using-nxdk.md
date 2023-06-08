@@ -44,6 +44,7 @@
 | dump-xbox | **Superseded by nxdk-rdt and [python-scripts](https://github.com/JayFoxRox/xbox-tools/tree/master/python-scripts).** Tool to dump Xbox EEPROM, Flash and HDD. | https://github.com/JayFoxRox/xbox-tools/tree/master/dump-xbox |
 | backup.c | Tool to dump the eeprom & config sector of your HDD (_probably doesn't work on softmods?_) | https://gist.github.com/GXTX/3bd63bc3d67e50aab27bb6d0c71e3ba3 |
 | Xbox PCI Header Dumper | Tool to dump PCI header contents with additional information into log file. | https://github.com/RadWolfie/xbox_pci_header_dumper |
+| Xbox Object Directory List | Tool to dump active object directory contents with additional information into log file. | https://github.com/RadWolfie/xbox_object_directory_list |
 
 ## Libraries
 
