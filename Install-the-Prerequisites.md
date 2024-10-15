@@ -40,7 +40,7 @@ Note that multiple arguments require you to put the entire command you're puttin
 You can install the prerequisites with **[Homebrew](http://brew.sh/)**, this should do the job (Xcode ships with `make`, `bison` and `flex`):
 
 ```sh
-brew install llvm cmake coreutils
+brew install cmake coreutils lld llvm
 ```
 
 ## Linux
