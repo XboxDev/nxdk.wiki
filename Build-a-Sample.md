@@ -8,7 +8,7 @@ To build the mesh sample, you can run:
 
 ```
 cd samples/mesh
-source ../../bin/activate
+eval "$(../../bin/activate -s)"
 make
 ```
 
