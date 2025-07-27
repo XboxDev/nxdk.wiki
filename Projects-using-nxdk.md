@@ -14,6 +14,7 @@
 | Cosmo's Cosmic Adventure | Port of [cosmo-engine](https://github.com/yuv422/cosmo-engine); A new game engine for playing [Cosmo's Cosmic Adventure](https://3drealms.com/catalog/cosmos-cosmic-adventure_37/). | https://github.com/Ryzee119/cosmo-engineX |
 | rsbsPLUS-xboxen | Joke port of the first V.Smile homebrew [rsbs](https://github.com/JayFoxRox/vsmile-rom) (Red sphere Blue sphere). | [https://github.com/rsbsPLUS-org/rsbsPLUS-xboxen](https://github.com/rsbsPLUS-org/rsbsPLUS-xboxen) |
 | Raptor-Xbox | Xbox port of Raptor Call of the Shadows | [https://github.com/RetroGamer02/raptor-consoles](https://github.com/RetroGamer02/raptor-consoles) |
+| Fallout-CE-Xbox | Xbox port of [Fallout: Community Edition](https://github.com/alexbatalov/fallout1-ce) | [https://github.com/jroc-hb/fallout1-ce-xbox](https://github.com/jroc-hb/fallout1-ce-xbox) |
 
 ## Emulators
 
