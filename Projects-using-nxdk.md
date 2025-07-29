@@ -15,6 +15,7 @@
 | rsbsPLUS-xboxen | Joke port of the first V.Smile homebrew [rsbs](https://github.com/JayFoxRox/vsmile-rom) (Red sphere Blue sphere). | [https://github.com/rsbsPLUS-org/rsbsPLUS-xboxen](https://github.com/rsbsPLUS-org/rsbsPLUS-xboxen) |
 | Raptor-Xbox | Xbox port of Raptor Call of the Shadows | [https://github.com/RetroGamer02/raptor-consoles](https://github.com/RetroGamer02/raptor-consoles) |
 | Fallout-CE-Xbox | Xbox port of [Fallout: Community Edition](https://github.com/alexbatalov/fallout1-ce) | [https://github.com/jroc-hb/fallout1-ce-xbox](https://github.com/jroc-hb/fallout1-ce-xbox) |
+| Fallout2-CE-Xbox | Xbox port of [Fallout 2: Community Edition](https://github.com/alexbatalov/fallout2-ce) | [https://github.com/MrMilenko/fallout2-ce](https://github.com/MrMilenko/fallout2-ce) |
 
 ## Emulators
 
