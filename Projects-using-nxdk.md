@@ -70,3 +70,4 @@ Projects should directly include these libraries directly (git submodule or inst
 | PH7 | Port of a very functional PHP5 compiler and virtual machine. (note some limitations) | https://github.com/JayFoxRox/nxdk/pull/81 |
 | lvgl-sdl | An SDL/nxdk wrapper for the Light and Versatile Graphics Library [lvgl.io](https://lvgl.io/). | https://github.com/Ryzee119/lvgl-sdl |
 | nxdk-ftp | An FTP server library for nxdk. | https://github.com/dracc/nxdk-ftp |
+| nxdk-sdl3 | GPU Accelerated SDL3 implementation for nxdk. | https://github.com/ryzee119/nxdk-sdl3 |
