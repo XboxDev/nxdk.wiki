@@ -30,6 +30,7 @@
 |---|---|---|
 | NevolutionX | An open-source, nxdk based dashboard. | https://github.com/dracc/NevolutionX |
 | LithiumX | Another open-source, nxdk based dashboard. | https://github.com/Ryzee119/LithiumX |
+| Kodi | An open-source multimedia center and entertainment hub | https://github.com/antonic901/xbmc4xbox-nxdk |
 
 ## Tools
 
