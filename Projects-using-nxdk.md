@@ -48,6 +48,7 @@
 | backup.c | Tool to dump the eeprom & config sector of your HDD (_probably doesn't work on softmods?_) | https://gist.github.com/GXTX/3bd63bc3d67e50aab27bb6d0c71e3ba3 |
 | Xbox PCI Header Dumper | Tool to dump PCI header contents with additional information into log file. | https://github.com/RadWolfie/xbox_pci_header_dumper |
 | Xbox Object Directory List | Tool to dump active object directory contents with additional information into log file. | https://github.com/RadWolfie/xbox_object_directory_list |
+| XNetProfiles | Utility for creating, modifying and applying custom profiles for the network settings of custom dashboards. | https://github.com/Abuzzcar/XNetProfiles | 
 
 ## Libraries
 
