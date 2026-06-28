@@ -73,4 +73,4 @@ Projects should directly include these libraries directly (git submodule or inst
 | lvgl-sdl | An SDL/nxdk wrapper for the Light and Versatile Graphics Library [lvgl.io](https://lvgl.io/). | https://github.com/Ryzee119/lvgl-sdl |
 | nxdk-ftp | An FTP server library for nxdk. | https://github.com/dracc/nxdk-ftp |
 | nxdk-sdl3 | GPU Accelerated SDL3 implementation for nxdk. | https://github.com/ryzee119/nxdk-sdl3 |
-| nxdk-sdl3 | OpenGL ES 1.1 implementation for nxdk. | https://github.com/ryzee119/nxdk-gles11 |
+| nxdk-gles11 | OpenGL ES 1.1 implementation for nxdk. | https://github.com/ryzee119/nxdk-gles11 |
