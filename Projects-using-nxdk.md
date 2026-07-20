@@ -74,3 +74,4 @@ Projects should directly include these libraries directly (git submodule or inst
 | nxdk-ftp | An FTP server library for nxdk. | https://github.com/dracc/nxdk-ftp |
 | nxdk-sdl3 | GPU Accelerated SDL3 implementation for nxdk. | https://github.com/ryzee119/nxdk-sdl3 |
 | nxdk-gles11 | OpenGL ES 1.1 implementation for nxdk. | https://github.com/ryzee119/nxdk-gles11 |
+| nxdk-audio | Hardware accelerated audio API | https://github.com/Ryzee119/nxdk-audio |
