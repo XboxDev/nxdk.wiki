@@ -16,7 +16,7 @@
 | Raptor-Xbox | Xbox port of Raptor Call of the Shadows | [https://github.com/RetroGamer02/raptor-consoles](https://github.com/RetroGamer02/raptor-consoles) |
 | Fallout-CE-Xbox | Xbox port of [Fallout: Community Edition](https://github.com/alexbatalov/fallout1-ce) | [https://github.com/jroc-hb/fallout1-ce-xbox](https://github.com/jroc-hb/fallout1-ce-xbox) |
 | Fallout2-CE-Xbox | Xbox port of [Fallout 2: Community Edition](https://github.com/alexbatalov/fallout2-ce) | [https://github.com/MrMilenko/fallout2-ce](https://github.com/MrMilenko/fallout2-ce) |
-
+| RedBaboon | An original 3D arcade dogfighting game (In the style of Crimson Skies) - fly a fighter plane against gorilla sky pirates and their zeppelin. | https://github.com/kooscode/redbaboon |
 ## Emulators
 
 | Title | Description | Link |
