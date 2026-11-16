@@ -19,6 +19,7 @@
 | RedBaboon | An original 3D arcade dogfighting game (In the style of Crimson Skies) - fly a fighter plane against gorilla sky pirates and their zeppelin. | https://github.com/kooscode/redbaboon |
 | Perfect Dark X | Original Xbox port of the Perfect Dark PC port, based on the N64 decompilation. Uses nxdk with a native pbkit/NV2A renderer and supports single-player and four-player split-screen on stock 64 MB hardware. | https://github.com/GTTeancum/Perfect-Dark-X |
 | ioQuake3-Xbox | Original Xbox port of Quake III Arena using ioquake3 and nxdk, with support for OpenArena and Team Arena. | https://github.com/Mayo1970/ioQuake3-Xbox |
+| Scratch Everywhere | A C++ Scratch runtime for running Scratch projects on the original Xbox and other platforms. The Xbox port uses nxdk. | https://github.com/ScratchEverywhere/ScratchEverywhere |
 ## Emulators
 
 | Title | Description | Link |
