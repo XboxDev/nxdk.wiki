@@ -35,7 +35,7 @@
 | NevolutionX | An open-source, nxdk based dashboard. | https://github.com/dracc/NevolutionX |
 | LithiumX | Another open-source, nxdk based dashboard. | https://github.com/Ryzee119/LithiumX |
 | Kodi | An open-source multimedia center and entertainment hub | https://github.com/antonic901/xbmc4xbox-nxdk |
-| XBL Dashboard | nxdk based dashboard with XB Online and social features. | https://xb.live/downloads |
+| XBL Dashboard | nxdk + SDL3 based dashboard with XB Online and social features. | https://xb.live/downloads |
 
 ## Tools
 
