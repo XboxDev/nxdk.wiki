@@ -21,17 +21,25 @@ For installation instructions, refer to the instructions for Linux for the respe
 
 ### Option 2: MSYS2
 Install **[MSYS2](http://www.msys2.org/)**.  
-In an MSYS2 shell, run:
+Open the **MSYS2 UCRT64** shell and install the packages.
 
 ```sh
-pacman -S make cmake git bison flex mingw-w64-x86_64-gcc mingw-w64-x86_64-llvm mingw-w64-x86_64-clang mingw-w64-x86_64-lld
+pacman -S make git bison flex \
+  mingw-w64-ucrt-x86_64-cmake \
+  mingw-w64-ucrt-x86_64-gcc \
+  mingw-w64-ucrt-x86_64-llvm \
+  mingw-w64-ucrt-x86_64-llvm-tools \
+  mingw-w64-ucrt-x86_64-clang \
+  mingw-w64-ucrt-x86_64-lld
 ```
 
-You'll need to use the `MSYS MinGW 64-Bit` shell when compiling the library or nxdk-powered applications.  
+You'll need to use the `MSYS2 UCRT64` shell when compiling the library or nxdk-powered applications.  
 If you want to execute a command within a command line or PowerShell window, use the following command:
+
 ```bat
-C:\msys64\msys2_shell.cmd -no-start -here -defterm -mingw64 -c <command>
+C:\msys64\msys2_shell.cmd -no-start -here -defterm -ucrt64 -c <command>
 ```
+
 Make sure to replace `C:\msys64\` with the location of your MSYS2 installation, and `<command>` with the command you want to run, i.e `make`.  
 Note that multiple arguments require you to put the entire command you're putting in place of `<command>` in quotation marks.
 
