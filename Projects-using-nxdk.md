@@ -21,6 +21,8 @@
 | ioQuake3-Xbox | Original Xbox port of Quake III Arena using ioquake3 and nxdk, with support for OpenArena and Team Arena. | https://github.com/Mayo1970/ioQuake3-Xbox |
 | Scratch Everywhere | A C++ Scratch runtime for running Scratch projects on the original Xbox and other platforms. The Xbox port uses nxdk. | https://github.com/ScratchEverywhere/ScratchEverywhere |
 | Super Mario War 2.0 | Original Xbox port of [Super Mario War 2.0](https://github.com/mmatyas/supermariowar), a local multiplayer platform brawler for up to four players. Based on [upstream’s last SDL2 revision](https://github.com/mmatyas/supermariowar/commit/c7056790ccb485b7309137251167b75fed1482e4). | https://github.com/ZacharyLeahan/supermariowar-nxdk |
+| AssaultCube | Early original Xbox port of [AssaultCube](https://assault.cubers.net/). Play a one-bot deathmatch on `ac_desert`. The development build also supports private LAN crossplay with a stock Windows client on a PC-hosted server. | https://github.com/ZacharyLeahan/assaultcube-nxdk |
+
 ## Emulators
 
 | Title | Description | Link |
